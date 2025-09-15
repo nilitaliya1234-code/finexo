@@ -1,0 +1,42 @@
+<section class="slider_section">
+  <div id="customCarousel1" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <f:for each="{data.tx_mask_slides}" as="slide" iteration="i">
+        <div class="carousel-item{f:if(condition: i.isFirst, then: ' active')}">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="detail-box">
+                  <h1>
+                    {slide.tx_mask_title}<br>
+                    {slide.tx_mask_subtitle}
+                  </h1>
+                  <p>{slide.tx_mask_description}</p>
+                  <div class="btn-box">
+                    <a href="{slide.tx_mask_link}" class="btn1">Read More</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="img-box">
+                  <f:for each="{slide.tx_mask_image}" as="image" iteration="imgIterator">
+                    <f:if condition="{imgIterator.isFirst}">
+                      <f:image image="{image}" alt="{slide.tx_mask_title}" />
+                    </f:if>
+                  </f:for>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </f:for>
+    </div>
+
+    <ol class="carousel-indicators">
+      <f:for each="{data.tx_mask_slides}" as="slide" iteration="i">
+        <li data-bs-target="#customCarousel1" data-bs-slide-to="{i.index}"
+          class="{f:if(condition: i.isFirst, then: 'active')}"></li>
+      </f:for>
+    </ol>
+  </div>
+</section>

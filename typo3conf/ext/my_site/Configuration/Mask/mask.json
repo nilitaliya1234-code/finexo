@@ -1,0 +1,1309 @@
+{
+    "version": "8.1.0",
+    "restructuringDone": false,
+    "tables": {
+        "tt_content": {
+            "elements": {
+                "about_block": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "bodytext",
+                        "tx_mask_image",
+                        "tx_mask_title",
+                        "tx_mask_description",
+                        "tx_mask_link",
+                        "tx_mask_button_name",
+                        "header_link"
+                    ],
+                    "columnsOverride": {
+                        "bodytext": {
+                            "config": {
+                                "wrap": "virtual"
+                            },
+                            "fullKey": "bodytext",
+                            "key": "bodytext",
+                            "type": "richtext"
+                        }
+                    },
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        "",
+                        "",
+                        "",
+                        "description",
+                        "",
+                        "",
+                        ""
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "about_block",
+                    "label": "About Block",
+                    "labels": [
+                        "Hading",
+                        "",
+                        "Image",
+                        "Title",
+                        "Description",
+                        "Link",
+                        "Button Name",
+                        "Link"
+                    ],
+                    "shortLabel": "",
+                    "sorting": 2
+                },
+                "customer_testimonials": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "tx_mask_cust_item"
+                    ],
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        ""
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "customer_testimonials",
+                    "label": "Customer Testimonials",
+                    "labels": [
+                        "",
+                        ""
+                    ],
+                    "shortLabel": "",
+                    "sorting": 5
+                },
+                "footeraddress": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "tx_mask_location",
+                        "tx_mask_number",
+                        "tx_mask_email"
+                    ],
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        "",
+                        "",
+                        ""
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "footeraddress",
+                    "label": "footeraddress",
+                    "labels": [
+                        "",
+                        "Location",
+                        "Number",
+                        "Email"
+                    ],
+                    "shortLabel": "",
+                    "sorting": 6
+                },
+                "footersubscribe": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "tx_mask_placeholder",
+                        "tx_mask_button"
+                    ],
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        "",
+                        ""
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "footersubscribe",
+                    "label": "footersubscribe",
+                    "labels": [
+                        "",
+                        "Placeholder",
+                        "Button"
+                    ],
+                    "shortLabel": "",
+                    "sorting": 7
+                },
+                "service_box": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "bodytext",
+                        "tx_mask_serviceitem",
+                        "tx_mask_button_name",
+                        "tx_mask_link"
+                    ],
+                    "columnsOverride": {
+                        "bodytext": {
+                            "config": {
+                                "wrap": "virtual"
+                            },
+                            "fullKey": "bodytext",
+                            "key": "bodytext",
+                            "type": "richtext"
+                        }
+                    },
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        "",
+                        "",
+                        "",
+                        ""
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "service_box",
+                    "label": "ServiceBox",
+                    "labels": [
+                        "",
+                        "",
+                        "Serviceitem",
+                        "Button Name",
+                        "Link"
+                    ],
+                    "saveAndClose": 1,
+                    "shortLabel": "",
+                    "sorting": 1
+                },
+                "service_box2": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "bodytext",
+                        "tx_mask_items",
+                        "tx_mask_button",
+                        "tx_mask_link"
+                    ],
+                    "columnsOverride": {
+                        "bodytext": {
+                            "config": {
+                                "wrap": "virtual"
+                            },
+                            "fullKey": "bodytext",
+                            "key": "bodytext",
+                            "type": "richtext"
+                        }
+                    },
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        "",
+                        "",
+                        "",
+                        "link"
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "service_box2",
+                    "label": "Service Box2",
+                    "labels": [
+                        "",
+                        "",
+                        "",
+                        "Button",
+                        "Link"
+                    ],
+                    "shortLabel": "",
+                    "sorting": 8
+                },
+                "slider_block": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "tx_mask_slides"
+                    ],
+                    "description": "",
+                    "descriptions": [
+                        ""
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "slider_block",
+                    "label": "Slider Block",
+                    "labels": [
+                        "Slides"
+                    ],
+                    "shortLabel": "",
+                    "sorting": 4
+                },
+                "team_block": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "tx_mask_members"
+                    ],
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        ""
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "team_block",
+                    "label": "Team block",
+                    "labels": [
+                        "heading",
+                        "Member"
+                    ],
+                    "shortLabel": "",
+                    "sorting": 0
+                },
+                "why_us": {
+                    "color": "#000000",
+                    "colorOverlay": "#000000",
+                    "columns": [
+                        "header",
+                        "tx_mask_whyus",
+                        "tx_mask_button_name",
+                        "tx_mask_link"
+                    ],
+                    "description": "",
+                    "descriptions": [
+                        "",
+                        "whyus",
+                        "",
+                        "link"
+                    ],
+                    "icon": "",
+                    "iconOverlay": "",
+                    "key": "why_us",
+                    "label": "Whyus",
+                    "labels": [
+                        "",
+                        "Whyus",
+                        "Button Name",
+                        "Link"
+                    ],
+                    "shortLabel": "",
+                    "sorting": 3
+                }
+            },
+            "sql": {
+                "tx_mask_button": {
+                    "tt_content": {
+                        "tx_mask_button": "mediumtext"
+                    }
+                },
+                "tx_mask_button_name": {
+                    "tt_content": {
+                        "tx_mask_button_name": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_cust_item": {
+                    "tt_content": {
+                        "tx_mask_cust_item": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_description": {
+                    "tt_content": {
+                        "tx_mask_description": "mediumtext"
+                    }
+                },
+                "tx_mask_email": {
+                    "tt_content": {
+                        "tx_mask_email": "mediumtext"
+                    }
+                },
+                "tx_mask_image": {
+                    "tt_content": {
+                        "tx_mask_image": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_items": {
+                    "tt_content": {
+                        "tx_mask_items": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_link": {
+                    "tt_content": {
+                        "tx_mask_link": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_location": {
+                    "tt_content": {
+                        "tx_mask_location": "mediumtext"
+                    }
+                },
+                "tx_mask_members": {
+                    "tt_content": {
+                        "tx_mask_members": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_number": {
+                    "tt_content": {
+                        "tx_mask_number": "mediumtext"
+                    }
+                },
+                "tx_mask_placeholder": {
+                    "tt_content": {
+                        "tx_mask_placeholder": "mediumtext"
+                    }
+                },
+                "tx_mask_serviceitem": {
+                    "tt_content": {
+                        "tx_mask_serviceitem": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_slides": {
+                    "tt_content": {
+                        "tx_mask_slides": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_title": {
+                    "tt_content": {
+                        "tx_mask_title": "mediumtext"
+                    }
+                },
+                "tx_mask_whyus": {
+                    "tt_content": {
+                        "tx_mask_whyus": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                }
+            },
+            "tca": {
+                "bodytext": {
+                    "bodytextTypeByElement": {
+                        "about_block": "text",
+                        "contentblock": "text",
+                        "customer_testimonials": "text",
+                        "service_box": "text",
+                        "service_box2": "text"
+                    },
+                    "coreField": 1,
+                    "fullKey": "bodytext",
+                    "key": "bodytext"
+                },
+                "header": {
+                    "coreField": 1,
+                    "fullKey": "header",
+                    "key": "header",
+                    "type": "string"
+                },
+                "header_link": {
+                    "coreField": 1,
+                    "fullKey": "header_link",
+                    "key": "header_link",
+                    "type": "link"
+                },
+                "tx_mask_button": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_button",
+                    "key": "button",
+                    "type": "text"
+                },
+                "tx_mask_button_name": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "input"
+                    },
+                    "fullKey": "tx_mask_button_name",
+                    "key": "button_name",
+                    "type": "string"
+                },
+                "tx_mask_cust_item": {
+                    "config": {
+                        "appearance": {
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "new": 1,
+                                "sort": 1
+                            },
+                            "levelLinksPosition": "top",
+                            "showAllLocalizationLink": 1,
+                            "showNewRecordLink": 1,
+                            "showPossibleLocalizationRecords": 1,
+                            "useSortable": 1
+                        },
+                        "foreign_field": "parentid",
+                        "foreign_sortby": "sorting",
+                        "foreign_table": "--inlinetable--",
+                        "foreign_table_field": "parenttable",
+                        "type": "inline"
+                    },
+                    "fullKey": "tx_mask_cust_item",
+                    "key": "cust_item",
+                    "type": "inline"
+                },
+                "tx_mask_description": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_description",
+                    "key": "description",
+                    "type": "text"
+                },
+                "tx_mask_email": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_email",
+                    "key": "email",
+                    "type": "text"
+                },
+                "tx_mask_image": {
+                    "config": {
+                        "appearance": {
+                            "elementBrowserEnabled": 1,
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "sort": 0
+                            },
+                            "fileUploadAllowed": 1,
+                            "useSortable": 1
+                        },
+                        "minitems": ""
+                    },
+                    "fullKey": "tx_mask_image",
+                    "imageoverlayPalette": 1,
+                    "key": "image",
+                    "type": "file"
+                },
+                "tx_mask_items": {
+                    "config": {
+                        "appearance": {
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "new": 1,
+                                "sort": 1
+                            },
+                            "levelLinksPosition": "top",
+                            "showAllLocalizationLink": 1,
+                            "showNewRecordLink": 1,
+                            "showPossibleLocalizationRecords": 1,
+                            "useSortable": 1
+                        },
+                        "foreign_field": "parentid",
+                        "foreign_sortby": "sorting",
+                        "foreign_table": "--inlinetable--",
+                        "foreign_table_field": "parenttable",
+                        "type": "inline"
+                    },
+                    "fullKey": "tx_mask_items",
+                    "key": "items",
+                    "type": "inline"
+                },
+                "tx_mask_link": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_link",
+                    "key": "link",
+                    "type": "link"
+                },
+                "tx_mask_location": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_location",
+                    "key": "location",
+                    "type": "text"
+                },
+                "tx_mask_members": {
+                    "config": {
+                        "appearance": {
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "new": 1,
+                                "sort": 1
+                            },
+                            "levelLinksPosition": "top",
+                            "showAllLocalizationLink": 1,
+                            "showNewRecordLink": 1,
+                            "showPossibleLocalizationRecords": 1,
+                            "useSortable": 1
+                        },
+                        "foreign_field": "parentid",
+                        "foreign_sortby": "sorting",
+                        "foreign_table": "--inlinetable--",
+                        "foreign_table_field": "parenttable",
+                        "type": "inline"
+                    },
+                    "fullKey": "tx_mask_members",
+                    "key": "members",
+                    "type": "inline"
+                },
+                "tx_mask_number": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_number",
+                    "key": "number",
+                    "type": "text"
+                },
+                "tx_mask_placeholder": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_placeholder",
+                    "key": "placeholder",
+                    "type": "text"
+                },
+                "tx_mask_serviceitem": {
+                    "config": {
+                        "appearance": {
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "new": 1,
+                                "sort": 1
+                            },
+                            "levelLinksPosition": "top",
+                            "showAllLocalizationLink": 1,
+                            "showNewRecordLink": 1,
+                            "showPossibleLocalizationRecords": 1,
+                            "useSortable": 1
+                        },
+                        "foreign_field": "parentid",
+                        "foreign_sortby": "sorting",
+                        "foreign_table": "--inlinetable--",
+                        "foreign_table_field": "parenttable",
+                        "type": "inline"
+                    },
+                    "fullKey": "tx_mask_serviceitem",
+                    "key": "serviceitem",
+                    "type": "inline"
+                },
+                "tx_mask_slides": {
+                    "config": {
+                        "appearance": {
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "new": 1,
+                                "sort": 1
+                            },
+                            "levelLinksPosition": "top",
+                            "showAllLocalizationLink": 1,
+                            "showNewRecordLink": 1,
+                            "showPossibleLocalizationRecords": 1,
+                            "useSortable": 1
+                        },
+                        "foreign_field": "parentid",
+                        "foreign_sortby": "sorting",
+                        "foreign_table": "--inlinetable--",
+                        "foreign_table_field": "parenttable",
+                        "type": "inline"
+                    },
+                    "fullKey": "tx_mask_slides",
+                    "key": "slides",
+                    "type": "inline"
+                },
+                "tx_mask_title": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_title",
+                    "key": "title",
+                    "type": "text"
+                },
+                "tx_mask_whyus": {
+                    "config": {
+                        "appearance": {
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "new": 1,
+                                "sort": 1
+                            },
+                            "levelLinksPosition": "top",
+                            "showAllLocalizationLink": 1,
+                            "showNewRecordLink": 1,
+                            "showPossibleLocalizationRecords": 1,
+                            "useSortable": 1
+                        },
+                        "foreign_field": "parentid",
+                        "foreign_sortby": "sorting",
+                        "foreign_table": "--inlinetable--",
+                        "foreign_table_field": "parenttable",
+                        "type": "inline"
+                    },
+                    "fullKey": "tx_mask_whyus",
+                    "key": "whyus",
+                    "type": "inline"
+                }
+            }
+        },
+        "tx_mask_cust_item": {
+            "sql": {
+                "tx_mask_description": {
+                    "tx_mask_cust_item": {
+                        "tx_mask_description": "mediumtext"
+                    }
+                },
+                "tx_mask_image": {
+                    "tx_mask_cust_item": {
+                        "tx_mask_image": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_subtitle": {
+                    "tx_mask_cust_item": {
+                        "tx_mask_subtitle": "mediumtext"
+                    }
+                },
+                "tx_mask_title": {
+                    "tx_mask_cust_item": {
+                        "tx_mask_title": "mediumtext"
+                    }
+                }
+            },
+            "tca": {
+                "tx_mask_description": {
+                    "config": {
+                        "enableRichtext": 1,
+                        "type": "text"
+                    },
+                    "fullKey": "tx_mask_description",
+                    "inlineParent": "tx_mask_cust_item",
+                    "key": "description",
+                    "order": 4,
+                    "type": "richtext"
+                },
+                "tx_mask_image": {
+                    "config": {
+                        "appearance": {
+                            "elementBrowserEnabled": 1,
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "sort": 0
+                            },
+                            "fileUploadAllowed": 1,
+                            "useSortable": 1
+                        },
+                        "minitems": ""
+                    },
+                    "fullKey": "tx_mask_image",
+                    "imageoverlayPalette": 1,
+                    "inlineParent": "tx_mask_cust_item",
+                    "key": "image",
+                    "order": 1,
+                    "type": "file"
+                },
+                "tx_mask_subtitle": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_subtitle",
+                    "inlineParent": "tx_mask_cust_item",
+                    "key": "subtitle",
+                    "order": 3,
+                    "type": "text"
+                },
+                "tx_mask_title": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_title",
+                    "inlineParent": "tx_mask_cust_item",
+                    "key": "title",
+                    "order": 2,
+                    "type": "text"
+                }
+            }
+        },
+        "tx_mask_items": {
+            "sql": {
+                "tx_mask_button_name": {
+                    "tx_mask_items": {
+                        "tx_mask_button_name": "mediumtext"
+                    }
+                },
+                "tx_mask_description": {
+                    "tx_mask_items": {
+                        "tx_mask_description": "mediumtext"
+                    }
+                },
+                "tx_mask_image": {
+                    "tx_mask_items": {
+                        "tx_mask_image": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_link": {
+                    "tx_mask_items": {
+                        "tx_mask_link": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_title": {
+                    "tx_mask_items": {
+                        "tx_mask_title": "mediumtext"
+                    }
+                }
+            },
+            "tca": {
+                "tx_mask_button_name": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_button_name",
+                    "inlineParent": "tx_mask_items",
+                    "key": "button_name",
+                    "order": 4,
+                    "type": "text"
+                },
+                "tx_mask_description": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_description",
+                    "inlineParent": "tx_mask_items",
+                    "key": "description",
+                    "order": 3,
+                    "type": "text"
+                },
+                "tx_mask_image": {
+                    "config": {
+                        "appearance": {
+                            "elementBrowserEnabled": 1,
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "sort": 0
+                            },
+                            "fileUploadAllowed": 1,
+                            "useSortable": 1
+                        },
+                        "minitems": ""
+                    },
+                    "fullKey": "tx_mask_image",
+                    "imageoverlayPalette": 1,
+                    "inlineParent": "tx_mask_items",
+                    "key": "image",
+                    "order": 2,
+                    "type": "file"
+                },
+                "tx_mask_link": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_link",
+                    "inlineParent": "tx_mask_items",
+                    "key": "link",
+                    "order": 5,
+                    "type": "link"
+                },
+                "tx_mask_title": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_title",
+                    "inlineParent": "tx_mask_items",
+                    "key": "title",
+                    "order": 1,
+                    "type": "text"
+                }
+            }
+        },
+        "tx_mask_members": {
+            "sql": {
+                "tx_mask_designation": {
+                    "tx_mask_members": {
+                        "tx_mask_designation": "mediumtext"
+                    }
+                },
+                "tx_mask_facebook": {
+                    "tx_mask_members": {
+                        "tx_mask_facebook": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_image": {
+                    "tx_mask_members": {
+                        "tx_mask_image": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_instagram": {
+                    "tx_mask_members": {
+                        "tx_mask_instagram": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_linkedin": {
+                    "tx_mask_members": {
+                        "tx_mask_linkedin": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_name": {
+                    "tx_mask_members": {
+                        "tx_mask_name": "mediumtext"
+                    }
+                },
+                "tx_mask_twitter": {
+                    "tx_mask_members": {
+                        "tx_mask_twitter": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_youtube": {
+                    "tx_mask_members": {
+                        "tx_mask_youtube": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                }
+            },
+            "tca": {
+                "tx_mask_designation": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_designation",
+                    "inlineParent": "tx_mask_members",
+                    "key": "designation",
+                    "label": "Designation",
+                    "order": 3,
+                    "type": "text"
+                },
+                "tx_mask_facebook": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_facebook",
+                    "inlineParent": "tx_mask_members",
+                    "key": "facebook",
+                    "order": 4,
+                    "type": "link"
+                },
+                "tx_mask_image": {
+                    "config": {
+                        "appearance": {
+                            "elementBrowserEnabled": 1,
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "sort": 0
+                            },
+                            "fileUploadAllowed": 1,
+                            "useSortable": 1
+                        },
+                        "minitems": ""
+                    },
+                    "fullKey": "tx_mask_image",
+                    "imageoverlayPalette": 1,
+                    "inlineParent": "tx_mask_members",
+                    "key": "image",
+                    "label": "Image",
+                    "order": 1,
+                    "type": "file"
+                },
+                "tx_mask_instagram": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_instagram",
+                    "inlineParent": "tx_mask_members",
+                    "key": "instagram",
+                    "order": 7,
+                    "type": "link"
+                },
+                "tx_mask_linkedin": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_linkedin",
+                    "inlineParent": "tx_mask_members",
+                    "key": "linkedin",
+                    "order": 6,
+                    "type": "link"
+                },
+                "tx_mask_name": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_name",
+                    "inlineParent": "tx_mask_members",
+                    "key": "name",
+                    "label": "Name",
+                    "order": 2,
+                    "type": "text"
+                },
+                "tx_mask_twitter": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_twitter",
+                    "inlineParent": "tx_mask_members",
+                    "key": "twitter",
+                    "order": 5,
+                    "type": "link"
+                },
+                "tx_mask_youtube": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_youtube",
+                    "inlineParent": "tx_mask_members",
+                    "key": "youtube",
+                    "order": 8,
+                    "type": "link"
+                }
+            }
+        },
+        "tx_mask_serviceitem": {
+            "sql": {
+                "tx_mask_description2": {
+                    "tx_mask_serviceitem": {
+                        "tx_mask_description2": "mediumtext"
+                    }
+                },
+                "tx_mask_image2": {
+                    "tx_mask_serviceitem": {
+                        "tx_mask_image2": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_link2": {
+                    "tx_mask_serviceitem": {
+                        "tx_mask_link2": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_link_name": {
+                    "tx_mask_serviceitem": {
+                        "tx_mask_link_name": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_title2": {
+                    "tx_mask_serviceitem": {
+                        "tx_mask_title2": "mediumtext"
+                    }
+                }
+            },
+            "tca": {
+                "tx_mask_description2": {
+                    "config": {
+                        "nullable": 0,
+                        "rows": "10",
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_description2",
+                    "inlineParent": "tx_mask_serviceitem",
+                    "key": "description2",
+                    "label": "Description2",
+                    "order": 3,
+                    "type": "text"
+                },
+                "tx_mask_image2": {
+                    "config": {
+                        "appearance": {
+                            "elementBrowserEnabled": 1,
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "sort": 0
+                            },
+                            "fileUploadAllowed": 1,
+                            "useSortable": 1
+                        },
+                        "minitems": ""
+                    },
+                    "description": "Image2",
+                    "fullKey": "tx_mask_image2",
+                    "imageoverlayPalette": 1,
+                    "inlineParent": "tx_mask_serviceitem",
+                    "key": "image2",
+                    "label": "Image2",
+                    "order": 1,
+                    "type": "file"
+                },
+                "tx_mask_link2": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "description": "link2",
+                    "fullKey": "tx_mask_link2",
+                    "inlineParent": "tx_mask_serviceitem",
+                    "key": "link2",
+                    "label": "Link2",
+                    "order": 5,
+                    "type": "link"
+                },
+                "tx_mask_link_name": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "input"
+                    },
+                    "fullKey": "tx_mask_link_name",
+                    "inlineParent": "tx_mask_serviceitem",
+                    "key": "link_name",
+                    "label": "LInk name",
+                    "order": 4,
+                    "type": "string"
+                },
+                "tx_mask_title2": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "description": "Title2",
+                    "fullKey": "tx_mask_title2",
+                    "inlineParent": "tx_mask_serviceitem",
+                    "key": "title2",
+                    "label": "Title2",
+                    "order": 2,
+                    "type": "text"
+                }
+            }
+        },
+        "tx_mask_slides": {
+            "sql": {
+                "tx_mask_description": {
+                    "tx_mask_slides": {
+                        "tx_mask_description": "mediumtext"
+                    }
+                },
+                "tx_mask_image": {
+                    "tx_mask_slides": {
+                        "tx_mask_image": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_link": {
+                    "tx_mask_slides": {
+                        "tx_mask_link": "varchar(255) DEFAULT '' NOT NULL"
+                    }
+                },
+                "tx_mask_subtitle": {
+                    "tx_mask_slides": {
+                        "tx_mask_subtitle": "mediumtext"
+                    }
+                },
+                "tx_mask_title": {
+                    "tx_mask_slides": {
+                        "tx_mask_title": "mediumtext"
+                    }
+                }
+            },
+            "tca": {
+                "tx_mask_description": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_description",
+                    "inlineParent": "tx_mask_slides",
+                    "key": "description",
+                    "order": 3,
+                    "type": "text"
+                },
+                "tx_mask_image": {
+                    "config": {
+                        "appearance": {
+                            "elementBrowserEnabled": 1,
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "sort": 0
+                            },
+                            "fileUploadAllowed": 1,
+                            "useSortable": 1
+                        },
+                        "minitems": ""
+                    },
+                    "fullKey": "tx_mask_image",
+                    "imageoverlayPalette": 1,
+                    "inlineParent": "tx_mask_slides",
+                    "key": "image",
+                    "order": 4,
+                    "type": "file"
+                },
+                "tx_mask_link": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "link"
+                    },
+                    "fullKey": "tx_mask_link",
+                    "inlineParent": "tx_mask_slides",
+                    "key": "link",
+                    "order": 5,
+                    "type": "link"
+                },
+                "tx_mask_subtitle": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_subtitle",
+                    "inlineParent": "tx_mask_slides",
+                    "key": "subtitle",
+                    "order": 2,
+                    "type": "text"
+                },
+                "tx_mask_title": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "fullKey": "tx_mask_title",
+                    "inlineParent": "tx_mask_slides",
+                    "key": "title",
+                    "order": 1,
+                    "type": "text"
+                }
+            }
+        },
+        "tx_mask_whyus": {
+            "sql": {
+                "tx_mask_description": {
+                    "tx_mask_whyus": {
+                        "tx_mask_description": "mediumtext"
+                    }
+                },
+                "tx_mask_image": {
+                    "tx_mask_whyus": {
+                        "tx_mask_image": "int(11) unsigned DEFAULT '0' NOT NULL"
+                    }
+                },
+                "tx_mask_title": {
+                    "tx_mask_whyus": {
+                        "tx_mask_title": "mediumtext"
+                    }
+                }
+            },
+            "tca": {
+                "tx_mask_description": {
+                    "config": {
+                        "nullable": 0,
+                        "rows": "10",
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "description": "description",
+                    "fullKey": "tx_mask_description",
+                    "inlineParent": "tx_mask_whyus",
+                    "key": "description",
+                    "label": "Description",
+                    "order": 3,
+                    "type": "text"
+                },
+                "tx_mask_image": {
+                    "config": {
+                        "appearance": {
+                            "elementBrowserEnabled": 1,
+                            "enabledControls": {
+                                "delete": 1,
+                                "dragdrop": 1,
+                                "hide": 1,
+                                "info": 1,
+                                "localize": 1,
+                                "sort": 0
+                            },
+                            "fileUploadAllowed": 1,
+                            "useSortable": 1
+                        },
+                        "minitems": ""
+                    },
+                    "description": "image",
+                    "fullKey": "tx_mask_image",
+                    "imageoverlayPalette": 1,
+                    "inlineParent": "tx_mask_whyus",
+                    "key": "image",
+                    "label": "Image",
+                    "order": 1,
+                    "type": "file"
+                },
+                "tx_mask_title": {
+                    "config": {
+                        "nullable": 0,
+                        "type": "text",
+                        "wrap": "virtual"
+                    },
+                    "description": "title",
+                    "fullKey": "tx_mask_title",
+                    "inlineParent": "tx_mask_whyus",
+                    "key": "title",
+                    "label": "Title",
+                    "order": 2,
+                    "type": "text"
+                }
+            }
+        }
+    }
+}

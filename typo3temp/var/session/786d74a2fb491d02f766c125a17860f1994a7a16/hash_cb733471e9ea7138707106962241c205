@@ -1,0 +1,1 @@
+active|b:1;authorized|b:1;lastSessionId|i:1757569695;tstamp|i:1757569695;expires|i:1757570595;isBackendSession|b:1;backendUserSession|a:3:{s:5:"nonce";s:40:"85be2807878b0dd8746461ee46157e6915aed91a";s:6:"userId";i:1;s:4:"hmac";s:64:"9f909fa7eb63224efd97aea3588fccfc88ef9014c87bee54e59bd46af303bafe";}

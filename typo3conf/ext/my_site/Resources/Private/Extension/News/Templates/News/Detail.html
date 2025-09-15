@@ -1,0 +1,83 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+	xmlns:n="http://typo3.org/ns/GeorgRinger/News/ViewHelpers" data-namespace-typo3-fluid="true">
+
+<f:layout name="General" />
+
+<f:section name="content">
+	
+
+	<div class="container py-5">
+		<div class="row">
+			<div class="col-md-8">
+
+				<!-- Title -->
+				<h1>{newsItem.title}</h1>
+
+				<!-- Date and Author -->
+				<p class="text-muted">
+					Published on <f:format.date format="d M Y">{newsItem.datetime}</f:format.date>
+					<f:if condition="{newsItem.author}"> by {newsItem.author}</f:if>
+				</p>
+
+				<!-- Main Image -->
+				<f:if condition="{newsItem.mediaPreviews}">
+					<div class="mb-4">
+						<f:for each="{newsItem.mediaPreviews}" as="media">
+							<f:media file="{media}" width="100%" alt="{media.alternative}" />
+						</f:for>
+					</div>
+				</f:if>
+
+				<!-- Teaser -->
+				<f:if condition="{newsItem.teaser}">
+					<p class="lead">{newsItem.teaser}</p>
+				</f:if>
+
+				<!-- Body Text -->
+				<f:if condition="{newsItem.bodytext}">
+					<div class="news-bodytext">
+						<f:format.raw>
+							<f:format.htmlentitiesDecode>{newsItem.bodytext}</f:format.htmlentitiesDecode>
+						</f:format.raw>
+
+					</div>
+				</f:if>
+
+				<!-- Categories -->
+				<f:if condition="{newsItem.categories}">
+					<div class="mt-3">
+						<strong>Categories:</strong>
+						<f:for each="{newsItem.categories}" as="category">
+							<span class="badge bg-primary">{category.title}</span>
+						</f:for>
+					</div>
+				</f:if>
+
+				<!-- Tags -->
+				<f:if condition="{newsItem.tags}">
+					<div class="mt-2">
+						<strong>Tags:</strong>
+						<f:for each="{newsItem.tags}" as="tag">
+							<span class="badge bg-secondary">{tag.title}</span>
+						</f:for>
+					</div>
+				</f:if>
+
+			</div>
+
+			<!-- Optional: Sidebar or image placement -->
+			<div class="col-md-4 text-end d-none d-md-block">
+				<!-- You can also display secondary image or ads here -->
+				
+			</div>
+		</div>
+
+		<!-- View All Button -->
+		<div class="text-center mt-5">
+			<f:link.page pageUid="{listPid}" class="btn btn-info">View all</f:link.page>
+		</div>
+	</div>
+
+</f:section>
+
+</html>

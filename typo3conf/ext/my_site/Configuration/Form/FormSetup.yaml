@@ -1,0 +1,14 @@
+TYPO3:
+  CMS:
+    Form:
+      prototypes:
+        standard:
+          formElementsDefinition:
+            Form:
+              renderingOptions:
+                templateRootPaths:
+                  100: 'EXT:my_site/Resources/Private/Extensions/Form/Frontend/Partials/'
+                layoutRootPaths:
+                  100: 'EXT:my_site/Resources/Private/Extensions/Form/Frontend/Layouts/'
+                partialRootPaths:
+                  100: 'EXT:my_site/Resources/Private/Extensions/Form/Frontend/Templates/'

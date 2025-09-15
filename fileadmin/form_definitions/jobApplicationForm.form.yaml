@@ -1,0 +1,55 @@
+
+renderingOptions:
+  submitButtonLabel: Submit
+type: Form
+identifier: jobApplicationForm
+label: 'Job Application Form'
+prototypeName: standard
+renderables:
+  -
+    renderingOptions:
+      previousButtonLabel: 'Previous step'
+      nextButtonLabel: 'Next step'
+    type: Page
+    identifier: page-1
+    label: ''
+    renderables:
+      -
+        defaultValue: ''
+        type: Text
+        identifier: text-1
+        label: Name
+      -
+        defaultValue: ''
+        type: Email
+        identifier: email-1
+        label: 'Email '
+        validators:
+          -
+            identifier: EmailAddress
+      -
+        defaultValue: ''
+        type: Telephone
+        identifier: telephone-1
+        label: 'Telephone number'
+      -
+        properties:
+          saveToFileMount: '1:/user_upload/'
+          allowedMimeTypes:
+            - application/pdf
+        type: FileUpload
+        identifier: fileupload-1
+        label: 'File upload'
+      -
+        properties:
+          options:
+            Exprience: senior
+            junior: junior
+        type: MultiSelect
+        identifier: multiselect-1
+        label: Exprience
+      -
+        defaultValue: ''
+        type: Textarea
+        identifier: textarea-1
+        label: Textarea

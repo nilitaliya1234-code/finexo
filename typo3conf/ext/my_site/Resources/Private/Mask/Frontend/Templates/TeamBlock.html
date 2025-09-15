@@ -1,0 +1,74 @@
+<section class="team_section layout_padding">
+    <div class="container-fluid">
+
+        <!-- Font Awesome CDN -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+        <div class="heading_container heading_center">
+            <f:if condition="{data.header}">
+                <h2>
+                    <f:format.html>{data.header}</f:format.html>
+                </h2>
+            </f:if>
+        </div>
+
+        <div class="team_container">
+            <div class="row">
+                <f:for each="{data.tx_mask_members}" as="member">
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="box">
+
+                            <f:if condition="{member.tx_mask_image}">
+                                <div class="img-box">
+                                    <f:image image="{member.tx_mask_image.0}" class="img1" alt="{member.tx_mask_name}"
+                                        width="250" height="250" />
+                                </div>
+                            </f:if>
+
+                            <div class="detail-box">
+                                <f:if condition="{member.tx_mask_name}">
+                                    <h5>{member.tx_mask_name}</h5>
+                                </f:if>
+                                <f:if condition="{member.tx_mask_designation}">
+                                    <p>{member.tx_mask_designation}</p>
+                                </f:if>
+                            </div>
+
+                            <f:if
+                                condition="{member.tx_mask_facebook} || {member.tx_mask_twitter} || {member.tx_mask_linkedin} || {member.tx_mask_instagram} || {member.tx_mask_youtube}">
+                                <div class="social_box">
+                                    <f:if condition="{member.tx_mask_facebook}">
+                                        <a href="{member.tx_mask_facebook}" target="_blank">
+                                            <i class="fab fa-facebook"></i>
+                                        </a>
+                                    </f:if>
+                                    <f:if condition="{member.tx_mask_twitter}">
+                                        <a href="{member.tx_mask_twitter}" target="_blank">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                    </f:if>
+                                    <f:if condition="{member.tx_mask_linkedin}">
+                                        <a href="{member.tx_mask_linkedin}" target="_blank">
+                                            <i class="fab fa-linkedin"></i>
+                                        </a>
+                                    </f:if>
+                                    <f:if condition="{member.tx_mask_instagram}">
+                                        <a href="{member.tx_mask_instagram}" target="_blank">
+                                            <i class="fab fa-instagram"></i>
+                                        </a>
+                                    </f:if>
+                                    <f:if condition="{member.tx_mask_youtube}">
+                                        <a href="{member.tx_mask_youtube}" target="_blank">
+                                            <i class="fab fa-youtube"></i>
+                                        </a>
+                                    </f:if>
+                                </div>
+                            </f:if>
+
+                        </div>
+                    </div>
+                </f:for>
+            </div>
+        </div>
+    </div>
+</section>

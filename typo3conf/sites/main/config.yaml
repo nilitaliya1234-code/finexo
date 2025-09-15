@@ -1,0 +1,17 @@
+base: 'http://finxo.localhost.com/'
+baseVariants:
+  -
+    base: dev.localhost
+    condition: 'applicationContext == "Development"'
+languages:
+  -
+    title: English
+    enabled: true
+    languageId: 0
+    base: /
+    locale: en_US.UTF-8
+    navigationTitle: English
+    flag: us
+luxletterUnsubscribePid: '2'
+rootPageId: 100
+websiteTitle: ''

@@ -1,0 +1,46 @@
+<section class="client_section layout_padding">
+  <div class="container">
+    <div class="heading_container heading_center psudo_white_primary mb_45">
+      <f:if condition="{data.header}">
+        <h2>
+          <f:format.raw>{data.header}</f:format.raw>
+        </h2>
+      </f:if>
+    </div>
+
+    <div class="carousel-wrap">
+      <div class="owl-carousel client_owl-carousel">
+        <f:for each="{data.tx_mask_cust_item}" as="item">
+          <div class="item">
+            <div class="box">
+
+              <f:if condition="{item.tx_mask_image.0}">
+                <div class="img-box">
+                  <f:image image="{item.tx_mask_image.0}" alt="{item.tx_mask_title}" class="box-img" />
+                </div>
+              </f:if>
+
+              <div class="detail-box">
+                <div class="client_id">
+                  <div class="client_info">
+                    <f:if condition="{item.tx_mask_title}">
+                      <h6>{item.tx_mask_title}</h6>
+                    </f:if>
+                    <f:if condition="{item.tx_mask_subtitle}">
+                      <p>{item.tx_mask_subtitle}</p>
+                    </f:if>
+                  </div>
+                  <i class="fa fa-quote-left" aria-hidden="true"></i>
+                </div>
+
+                <f:if condition="{item.tx_mask_description}">
+                  <p>{item.tx_mask_description -> f:format.raw()}</p>
+                </f:if>
+              </div>
+            </div>
+          </div>
+        </f:for>
+      </div>
+    </div>
+  </div>
+</section>

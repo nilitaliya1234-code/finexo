@@ -1,0 +1,56 @@
+{
+    "modules": [],
+    "properties": {
+        "backendModules": [
+            {
+                "actions": {
+                    "controllerActionCombinations": ""
+                },
+                "description": "",
+                "key": "",
+                "mainModule": "",
+                "name": "",
+                "tabLabel": ""
+            }
+        ],
+        "description": "Simple events manager (list + show + admin CRUD)",
+        "emConf": {
+            "category": "plugin",
+            "custom_category": "",
+            "dependsOn": "typo3 => 12.4.0-12.4.99",
+            "disableLocalization": false,
+            "disableVersioning": false,
+            "generateDocumentationTemplate": false,
+            "generateEditorConfig": true,
+            "generateEmptyGitRepository": false,
+            "sourceLanguage": "en",
+            "state": "alpha",
+            "targetVersion": "12.4",
+            "version": "0.0.1"
+        },
+        "extensionKey": "myvendor_events",
+        "name": "Events Manager",
+        "originalExtensionKey": "",
+        "originalVendorName": "",
+        "persons": [],
+        "plugins": [
+            {
+                "actions": {
+                    "controllerActionCombinations": "",
+                    "noncacheableActions": ""
+                },
+                "description": "",
+                "key": "",
+                "name": ""
+            }
+        ],
+        "vendorName": "MyVendor"
+    },
+    "wires": [],
+    "storagePath": "\/var\/www\/html\/typo3\/typo3conf\/ext\/",
+    "log": {
+        "last_modified": "2025-09-10 11:23",
+        "extension_builder_version": "12.0.0-beta.2",
+        "be_user": "Nil italiya (1)"
+    }
+}

@@ -1,0 +1,15 @@
+<?php
+return array (
+  'typoscript' => 
+  array (
+    0 => 'TYPO3\\CMS\\Core\\ExpressionLanguage\\TypoScriptConditionProvider',
+    1 => 'T3\\Dce\\Components\\UserConditions\\TypoScriptConditionProvider',
+    2 => 'In2code\\Powermail\\Condition\\PowermailTypoScriptConditionProvider',
+  ),
+  'form' => 
+  array (
+    0 => 'TYPO3\\CMS\\Core\\ExpressionLanguage\\TypoScriptConditionProvider',
+    1 => 'TYPO3\\CMS\\Form\\Domain\\Condition\\ConditionProvider',
+  ),
+);
+#

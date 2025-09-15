@@ -1,0 +1,146 @@
+#
+# BACKENDLAYOUT: DEFAULT
+#
+mod {
+     web_layout {
+        BackendLayouts {
+            default {
+                title = LLL:EXT:my_site/Resources/Private/Language/locallang_be.xlf:backend_layout.default
+                config {
+                    backend_layout {
+                        colCount = 1
+                        rowCount = 2
+                        rows {
+                            1 {
+                                columns {
+                                    1 {
+                                        name = Slider
+                                        colPos = 1
+                                    }
+                                }
+                            },
+                            2 {
+                                columns {
+                                 1 {
+                                        name = Section
+                                        colPos = 0
+                                    }
+                                }
+                            },
+                           
+                        }
+                    }
+                }
+                icon = EXT:my_site/Resources/Public/Images/BackendLayouts/default.png
+            }
+        }
+    }
+}
+
+mod.web_layout.BackendLayouts {
+  About {
+    title = About Layout
+    icon = EXT:my_site/Resources/Public/Images/BackendLayouts/default.png
+    config {
+      backend_layout {
+            colCount = 1
+            rowCount = 1
+            rows {
+              1 {
+                columns {
+                  1 {
+                    name = About 
+                    colPos = 2
+                  }
+                }
+              }
+            }
+          }
+    }
+  }
+}
+mod {
+  web_layout {
+    BackendLayouts {
+      Service {
+        title = Service Layout
+        config {
+          backend_layout {
+            colCount = 1
+            rowCount = 1
+            rows {
+              1 {
+                columns {
+                  1 {
+                    name = Service
+                    colPos = 1
+                  }
+                }
+              }
+            }
+          }
+        }
+        icon = EXT:my_site/Resources/Public/Images/BackendLayouts/default.png
+      }
+    }
+  }
+}
+
+
+mod {
+  web_layout {
+    BackendLayouts {
+      Whyus {
+        title = Whyus Layout
+        config {
+          backend_layout {
+            colCount = 1
+            rowCount = 1
+            rows {
+              1 {
+                columns {
+                  1 {
+                    name = Whyus
+                    colPos = 3
+                  }
+                }
+              }
+            }
+          }
+        }
+        icon = EXT:my_site/Resources/Public/Images/BackendLayouts/default.png
+      }
+    }
+  }
+}
+
+
+
+mod {
+  web_layout {
+    BackendLayouts {
+      Team {
+        title = Team Layout
+        config {
+          backend_layout {
+            colCount = 1
+            rowCount = 1
+            rows {
+              1 {
+                columns {
+                  1 {
+                    name = About
+                    colPos = 4
+                  }
+                }
+              }
+            }
+          }
+        }
+        icon = EXT:my_site/Resources/Public/Images/BackendLayouts/default.png
+      }
+    }
+  }
+}
+
+

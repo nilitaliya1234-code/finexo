@@ -1,0 +1,17 @@
+{
+    "configuration": {
+        "systemId": "3f2f573c-af8f-43bf-a02d-a350d8b0dd10",
+        "importExample": true,
+        "typo3": {
+            "builderUrl": "https:\/\/typo3.extension-builder.dev",
+            "builderApi": "\/api\/v1\/extensionbuildcoretypo3",
+            "authUrl": "https:\/\/auth.extension-builder.dev",
+            "authApi": "\/api\/v1\/extensionbuilderKey",
+            "dataPath": ".ExtensionBuilder",
+            "buildPath": "ExtensionBuilder",
+            "composerPath": "packages",
+            "composerAdd": true,
+            "htaccessAdd": true
+        }
+    }
+}

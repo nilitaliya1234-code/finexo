@@ -1,0 +1,45 @@
+
+renderingOptions:
+  submitButtonLabel: Subscribe
+type: Form
+identifier: subscribe_1
+label: Subscribe
+prototypeName: standard
+finishers:
+  -
+    options:
+      subject: 'Contact Form'
+      recipients:
+        test@test.com: Test
+      senderAddress: '{email-2}'
+      senderName: Web
+      addHtmlPart: true
+      attachUploads: true
+      title: ''
+    identifier: EmailToSender
+  -
+    options:
+      pageUid: '167'
+      additionalParameters: ''
+      fragment: '#c357'
+    identifier: Redirect
+renderables:
+  -
+    renderingOptions:
+      previousButtonLabel: 'Previous step'
+      nextButtonLabel: 'Next step'
+    type: Page
+    identifier: page-1
+    label: ''
+    renderables:
+      -
+        defaultValue: ''
+        type: Email
+        identifier: email-2
+        label: ''
+        properties:
+          fluidAdditionalAttributes:
+            placeholder: 'Enter email '
+        validators:
+          -
+            identifier: EmailAddress

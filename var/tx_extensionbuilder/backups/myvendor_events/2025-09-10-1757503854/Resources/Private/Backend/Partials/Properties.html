@@ -1,0 +1,20 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<table class="tx-myvendor-events" >
+	<tr>
+		<td><f:translate key="tx_myvendorevents_domain_model_.title" /></td>
+		<td>{.title}</td>
+	</tr>
+	<tr>
+		<td><f:translate key="tx_myvendorevents_domain_model_.date" /></td>
+		<td>{.date -> f:format.date()}</td>
+	</tr>
+	<tr>
+		<td><f:translate key="tx_myvendorevents_domain_model_.location" /></td>
+		<td>{.location}</td>
+	</tr>
+	<tr>
+		<td><f:translate key="tx_myvendorevents_domain_model_.image" /></td>
+		<td>{.image.originalResource.name}</td>
+	</tr>
+</table>
+</html>

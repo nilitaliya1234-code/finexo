@@ -1,0 +1,47 @@
+<html
+    xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:be="http://typo3.org/ns/TYPO3/CMS/Backend/ViewHelpers"
+    data-namespace-typo3-fluid="true">
+
+<f:layout name="Default" />
+
+This template is responsible for creating a table of domain objects.
+
+If you modify this template, do not forget to change the overwrite settings
+in /Configuration/ExtensionBuilder/settings.yaml:
+  Resources:
+    Private:
+      Backend:
+        Templates:
+          :
+            List.html: keep
+
+Otherwise your changes will be overwritten the next time you save the extension in the extension builder
+
+<f:section name="Content">
+    <h1>Listing for </h1>
+
+    <f:flashMessages />
+
+    <table class="table table-hover tx_myvendorevents">
+        <tr>
+            <th><f:translate key="tx_myvendorevents_domain_model_.title" /></th>
+            <th><f:translate key="tx_myvendorevents_domain_model_.date" /></th>
+            <th><f:translate key="tx_myvendorevents_domain_model_.location" /></th>
+            <th><f:translate key="tx_myvendorevents_domain_model_.image" /></th>
+            <th></th>
+        </tr>
+        <f:for each="{s}" as="">
+            <tr>
+                <td><f:link.action action="show" arguments="{: }"><f:sanitize.html>{.title}</f:sanitize.html></f:link.action></td>
+                <td><f:link.action action="show" arguments="{: }"><f:sanitize.html>{.date -> f:format.date()}</f:sanitize.html></f:link.action></td>
+                <td><f:link.action action="show" arguments="{: }"><f:sanitize.html>{.location}</f:sanitize.html></f:link.action></td>
+                <td><f:link.action action="show" arguments="{: }"><f:sanitize.html>{.image.originalResource.name}</f:sanitize.html></f:link.action></td>
+                <td class="text-end"><f:link.action action="edit" arguments="{: }" class="btn btn-warning me-2">Edit</f:link.action><f:link.action action="delete" arguments="{: }" class="btn btn-danger">Delete</f:link.action></td>
+            </tr>
+        </f:for>
+    </table>
+
+    <f:link.action action="new" class="btn btn-default">New </f:link.action>
+</f:section>
+</html>

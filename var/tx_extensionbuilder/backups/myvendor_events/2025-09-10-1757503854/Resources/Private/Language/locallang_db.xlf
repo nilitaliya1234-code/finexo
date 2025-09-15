@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="EXT:myvendor_events/Resources/Private/Language/locallang_db.xlf" date="2025-09-10T11:23:26Z" product-name="myvendor_events">
+		<header/>
+		<body>
+			<trans-unit id="tx_myvendorevents_domain_model_" resname="tx_myvendorevents_domain_model_">
+				<source></source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.description" resname="tx_myvendorevents_domain_model_.description">
+				<source></source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.title" resname="tx_myvendorevents_domain_model_.title">
+				<source>Title</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.title.description" resname="tx_myvendorevents_domain_model_.title.description">
+				<source>Title</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.date" resname="tx_myvendorevents_domain_model_.date">
+				<source>Date</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.date.description" resname="tx_myvendorevents_domain_model_.date.description">
+				<source>Date</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.location" resname="tx_myvendorevents_domain_model_.location">
+				<source>Location</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.location.description" resname="tx_myvendorevents_domain_model_.location.description">
+				<source>Location</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.image" resname="tx_myvendorevents_domain_model_.image">
+				<source>Image</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendorevents_domain_model_.image.description" resname="tx_myvendorevents_domain_model_.image.description">
+				<source>Image</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendor_events_eventlist.name" resname="tx_myvendor_events_eventlist.name">
+				<source>Event List</source>
+			</trans-unit>
+			<trans-unit id="tx_myvendor_events_eventlist.description" resname="tx_myvendor_events_eventlist.description">
+				<source>List and show events</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

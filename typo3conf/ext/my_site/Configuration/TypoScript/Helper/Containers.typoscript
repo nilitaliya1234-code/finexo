@@ -1,0 +1,22 @@
+
+tt_content.two-column-50 < lib.contentElement
+tt_content.two-column-50 {
+    templateName = TwoColumn50
+    templateRootPaths {
+        10 = EXT:my_site/Resources/Private/Templates/Extensions/Container/
+    }
+    dataProcessing {
+        100 = B13\Container\DataProcessing\ContainerProcessor
+    }
+}
+
+tt_content.three-column < lib.contentElement
+tt_content.three-column {
+    templateName = ThreeColumn
+    templateRootPaths {
+        10 = EXT:my_site/Resources/Private/Templates/Extensions/Container/
+    }
+    dataProcessing {
+        100 = B13\Container\DataProcessing\ContainerProcessor
+    }
+}

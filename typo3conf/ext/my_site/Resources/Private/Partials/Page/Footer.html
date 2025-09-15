@@ -1,0 +1,54 @@
+<section class="info_section layout_padding2">
+    <div class="container">
+        <div class="row">
+
+            <!-- Address Column -->
+            <div class="col-md-6 col-lg-3 info_col">
+                <f:cObject typoscriptObjectPath="lib.footerLeft" />
+                <div class="info_social">
+                    <f:cObject typoscriptObjectPath="lib.footerSocialIcons" />
+                </div>
+            </div>
+
+            <!-- Info Column (HTML / Text content, not Mask) -->
+            <div class="col-md-6 col-lg-3 info_col">
+                <div class="info_detail">
+                    <h4>Info</h4>
+                    <p>
+                        <f:cObject typoscriptObjectPath="lib.footerCenter" />
+                    </p>
+                </div>
+            </div>
+
+            <!-- Links Column -->
+            <div class="col-md-6 col-lg-2 mx-auto info_col">
+                <div class="info_link_box">
+                    <h4>Links</h4>
+                    <div class="info_links">
+                        <f:for each="{mainnavigation}" as="item">
+                            <a href="{item.link}">{item.title}</a>
+                        </f:for>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subscribe Column -->
+            <div class="col-md-6 col-lg-3 info_col">
+                <h4>Subscribe</h4>
+                <f:cObject typoscriptObjectPath="lib.footerSubscribe" />
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- footer bottom -->
+<section class="footer_section">
+    <div class="container">
+        <p>
+            &copy; <f:format.date format="Y">{f:format.date(date: 'now')}</f:format.date> All Rights Reserved By
+            <a href="https://html.design/">Free Html Templates</a>
+        </p>
+    </div>
+</section>

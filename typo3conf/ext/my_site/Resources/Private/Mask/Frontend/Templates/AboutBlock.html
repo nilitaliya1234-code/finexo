@@ -1,0 +1,50 @@
+<section id="c{data.uid}" class="about_section layout_padding">
+    <div class="container">
+        <div class="heading_container heading_center">
+            <f:if condition="{data.header}">
+                <h2>
+                    <f:format.html>{data.header}</f:format.html>
+                </h2>
+            </f:if>
+            <f:if condition="{data.bodytext}">
+                <p>{data.bodytext}</p>
+            </f:if>
+        </div>
+
+        <div class="row">
+            <f:if condition="{data.tx_mask_image.0}">
+                <div class="col-md-6">
+                    <div class="img-box">
+                        <f:image image="{data.tx_mask_image.0}" alt="{data.tx_mask_title}" class="img-fluid"
+                            maxWidth="400" />
+                    </div>
+                </div>
+            </f:if>
+
+            <div class="{f:if(condition: data.tx_mask_image.0, then: 'col-md-6', else: 'col-md-12')}">
+                <div class="detail-box">
+                    <f:if condition="{data.tx_mask_title}">
+                        <h3>{data.tx_mask_title}</h3>
+                    </f:if>
+
+                    <f:if condition="{data.tx_mask_description}">
+                        <p>
+                            <f:format.nl2br>{data.tx_mask_description}</f:format.nl2br>
+                        </p>
+                    </f:if>
+
+                    <f:if condition="{data.tx_mask_link}">
+                        <div class="btn-box">
+                            <f:link.typolink parameter="{data.tx_mask_link}" class="btn1">
+                                <f:if condition="{data.tx_mask_button_name}">
+                                    <f:then>{data.tx_mask_button_name}</f:then>
+                                    <f:else>Read More</f:else>
+                                </f:if>
+                            </f:link.typolink>
+                        </div>
+                    </f:if>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

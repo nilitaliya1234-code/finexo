@@ -1,0 +1,18 @@
+<f:layout name="Default" />
+
+<f:section name="main">
+
+    <f:form object="{form}" action="{form.renderingOptions.controllerAction}"
+        method="{form.renderingOptions.httpMethod}" id="{form.identifier} parkett-kontakt-my-form"
+        section="{form.identifier}" enctype="{form.renderingOptions.httpEnctype}"
+        addQueryString="{form.renderingOptions.addQueryString}"
+        argumentsToBeExcludedFromQueryString="{form.renderingOptions.argumentsToBeExcludedFromQueryString}"
+        additionalParams="{form.renderingOptions.additionalParams}"
+        additionalAttributes="{formvh:translateElementProperty(element: form, property: 'fluidAdditionalAttributes')}">
+
+        <f:render partial="Form/{form.currentPage.templateName}" arguments="{page: form.currentPage}" />
+        <div class="actions">
+            <f:render partial="Form/Navigation" arguments="{form: form}" />
+        </div>
+    </f:form>
+</f:section>

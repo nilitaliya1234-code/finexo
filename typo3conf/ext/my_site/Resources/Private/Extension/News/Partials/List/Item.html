@@ -1,0 +1,46 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+      xmlns:n="http://typo3.org/ns/GeorgRinger/News/ViewHelpers"
+      data-namespace-typo3-fluid="true">
+
+<div class="col-md-4">
+  <div class="box text-center p-3" style="background: #f8f8f8; border-radius: 10px;">
+    <div class="img-box mb-3">
+      <n:link newsItem="{newsItem}" settings="{settings}">
+        <f:if condition="{newsItem.mediaPreviews}">
+          <f:then>
+            <f:image image="{newsItem.mediaPreviews.0}"
+                     alt="{newsItem.mediaPreviews.0.originalResource.alternative}"
+                     title="{newsItem.mediaPreviews.0.originalResource.title}"
+                     maxWidth="200"
+                     class="img-fluid" />
+          </f:then>
+
+        </f:if>
+      </n:link>
+    </div>
+
+    <div class="detail-box">
+      <h5 class="mb-2">
+        <n:link newsItem="{newsItem}" settings="{settings}">
+          {newsItem.title}
+        </n:link>
+      </h5>
+
+      <p class="mb-2">
+        <f:if condition="{newsItem.teaser}">
+          <f:then>{newsItem.teaser -> f:format.crop(maxCharacters: '120')}</f:then>
+          <f:else>{newsItem.bodytext -> f:format.crop(maxCharacters: '120')}</f:else>
+        </f:if>
+      </p>
+
+      <n:link newsItem="{newsItem}" settings="{settings}" class="btn btn-link p-0">
+        Read more
+      </n:link>
+
+      <p class="news-date text-muted mt-2">
+        <f:format.date format="m/d/Y">{newsItem.datetime}</f:format.date>
+      </p>
+    </div>
+  </div>
+</div>
+</html>

@@ -1,0 +1,20 @@
+<f:layout name="Default" />
+
+<f:section name="Main">
+
+  <div class="hero_area">
+    <div class="hero_bg_box">
+      <div class="bg_img_box">
+        <f:image src="EXT:my_site/Resources/Public/Images/hero-bg.png" alt="Hero Background" class="img-fluid" />
+      </div>
+    </div>
+
+    <f:render partial="Header" arguments="{_all}" />
+
+    <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '1'}" />
+  </div>
+
+  <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '0'}" />
+
+  <f:render partial="Footer" arguments="{_all}" />
+</f:section>

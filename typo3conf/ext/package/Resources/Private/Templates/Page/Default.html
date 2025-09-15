@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" lang="en">
+<head>
+  <title>{page.title}</title>
+  <f:render section="Header" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <ul>
+        <f:cObject typoscriptObjectPath="lib.mainMenu" />
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Page Content -->
+  <main>
+    <f:format.raw>{content_main}</f:format.raw>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My TYPO3 Site</p>
+  </footer>
+
+</body>
+</html>
+

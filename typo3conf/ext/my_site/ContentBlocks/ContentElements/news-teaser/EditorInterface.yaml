@@ -1,0 +1,24 @@
+name: company/news-teaser
+typeName: company_newsteaser
+group: common
+prefixFields: true
+prefixType: full
+fields:
+  -
+    identifier: header
+    useExistingField: true
+
+   
+  - identifier: subheader
+    label: Subheader
+    type: Text
+
+  - identifier: description
+    label: Description
+    type: Textarea
+    
+
+  - identifier: image
+    label: Teaser Image
+    type: File
+    maxItems: 1
